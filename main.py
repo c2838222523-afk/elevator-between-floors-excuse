@@ -5,10 +5,12 @@ in the elevator's own first-person voice.
 """
 import os
 
-# v1: a passenger the elevator is avoiding, and why this spot was chosen.
+# v3 (final): drop the generic break joke; one petty grudge (the stroller
+# wedged in the doors daily, for gossip) and the punchline lands last.
 LINE = (
-    "I stopped between floors because the man from the eighth floor "
-    "keeps pressing all my buttons, and I needed a minute alone."
+    "I stopped between 6 and 7 on purpose: the woman from 7 wedges my "
+    "doors daily with her stroller to finish her gossip, so now she can "
+    "finish it with no signal."
 )
 
 assert 1 <= len(LINE) <= 160, len(LINE)
